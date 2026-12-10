@@ -3,7 +3,7 @@ import { loginAndSaveToken, fetchSecret } from './auth';
 async function testAuth() {
   try {
     await loginAndSaveToken("admin", "password123");
-    console.log("Token saved to localStorage!");
+    console.log("Token saved to cookie!");
 
     const secret = await fetchSecret();
     console.log("Secret data:", secret);
